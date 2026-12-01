@@ -60,6 +60,11 @@ Self-supervised Learning, Multi-modal Learning
 
 **First author or \*Equal contribution:**
 
+![Static Badge](https://img.shields.io/badge/AAAI%202027-CCF%20A-red)
+**Learning from Your Own Mistakes: Constructing Learnable Micro-Reflective Trajectories for Self-Distillation** <br> 
+_**Z Huang**, H Gao, Z Dong, Y Chen, Y Luo, C Qin, J Wang, Y Yang, G Jiang_ <br>
+[[paper]](https://arxiv.org/abs/2606.18844) <br>
+
 ![Static Badge](https://img.shields.io/badge/BioInformatics-CCF%20A-red)
 **Disentangled Diffusion Model for 3D Molecular Generation with Protein-Ligand Interaction Priors** <br>
 _**Z Huang**, L Yang, C Qin, Y Xing, H Yu, X Zhou, B Zheng, Y Wang, X Gao, W Yang_ <br>
@@ -99,11 +104,6 @@ _**Z Huang**, L Yang, Z Zhang, X Zhou, Y Bao, X Zheng, Y Yang, Y Wang, W Yang_ <
 **FMOPF: Latent Flow Matching with Constraint-Aware Interaction Priors for AC Optimal Power Flow** <br> 
 _**Z Huang**_ <br>
 [[paper]](https://arxiv.org/abs/2607.22788) <br>
-
-![Static Badge](https://img.shields.io/badge/arXiv-2606.18844-red)
-**Learning from Your Own Mistakes: Constructing Learnable Micro-Reflective Trajectories for Self-Distillation** <br> 
-_**Z Huang**, H Gao, Z Dong, Y Chen, Y Luo, C Qin, J Wang, Y Yang, G Jiang_ <br>
-[[paper]](https://arxiv.org/abs/2606.18844) <br>
 
 ![Static Badge](https://img.shields.io/badge/arXiv-2501.04325-red)
 **Edit as You See: Image-guided Video Editing via Masked Motion Modeling** <br> 
